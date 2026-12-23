@@ -6,6 +6,10 @@ ReplayArc is a portable Windows keyboard and mouse recorder for supervised, auth
 
 The Windows x64 build is in [downloads/ReplayArc.exe](downloads/ReplayArc.exe). Save it and check the [SHA-256 checksum](downloads/SHA256SUMS.txt) before running it. The executable is unsigned and Windows may show a publisher warning. A checksum verifies file integrity, not publisher identity or safety.
 
+## Checking a Windows warning
+
+ReplayArc records keyboard and mouse actions so it can replay them. The downloadable executable is unsigned, which can cause Windows SmartScreen to show a publisher warning. If Windows flags the file, stop and review the source and download location. Compare the SHA-256 hash with `downloads/SHA256SUMS.txt` using `Get-FileHash -Algorithm SHA256 .\ReplayArc.exe` in PowerShell. A matching hash confirms the file matches the published checksum, and does not establish that it is safe. Keep Windows protections enabled.
+
 ## Features
 
 - Record and replay keyboard, mouse and wheel actions.
